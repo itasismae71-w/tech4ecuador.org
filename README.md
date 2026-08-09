@@ -117,3 +117,4 @@ SASS is basically a supercharged version of CSS. You can find out more about the
 npm create the large `node_modules` folder containing a lot more than the Template requires. All that is needed is copied from this directory into Template directories by gulp, so you don't have to upload this directory when you upload the Template files to your server.
 
 ### Happy Coding
+Ismael Itás
